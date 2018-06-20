@@ -7,7 +7,7 @@
 4. If necessary, go to Advanced Options tab and under Generated Items section choose item kinds which will be generated
 ![step 4](https://32kda.github.io/osm2xp/screenshots/osm2xp_3.png)
 5. Click "Build" on toolbar (hammer icon). Generation process will start
-![step 5](https://32kda.github.io/osm2xp/screenshots/osm2xp_5.png)
+![step 5](https://32kda.github.io/osm2xp/screenshots/osm2xp_4.png)
 6. After generation finishes, you can go to folder, in which original PBF file was located. You would see generated scenery folder there
 
 ### Some notes on using generated scenery
