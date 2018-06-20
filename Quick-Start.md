@@ -1,9 +1,13 @@
 0. Edit/ elaborate area of interest on OSM site - they have pretty good online editor, very convenient for editing lines and polygons
 1. Download OSM data file of interesting area. At this moment (06.2018) [bbbike.org](https://extract.bbbike.org/ "bbbike.org") is a good choice to do this, follow instructions on their site
 2. Launch OSM2XP, choose X-Plane 10 mode using toolbar "Modes" action. On "Scenery" tab in "Scene file" field choose your OSM PBF file using "Browse" button or just paste a path to it. Edit "Scene name" field to change resulting scenery folder name if you want 
+![step 2](https://32kda.github.io/osm2xp/screenshots/osm2xp_1.png)
 3. If necessary, go to "Buildings" tab and in "Facade sets" section configure used facade sets by selecting either facade set folder or facade set descriptor file. One facade set is provided by default with OSM2XP as an example, but it was composed by me from Alex Krug's work, some other open stuff from the Internet and some my facades, and, of course it would not suit for any area on Earth). If you want to edit facade set and/or preview it's facades, use toolbar action Tools > Facade Set Editor  
+![step 3](https://32kda.github.io/osm2xp/screenshots/osm2xp_2.png)
 4. If necessary, go to Advanced Options tab and under Generated Items section choose item kinds which will be generated
+![step 4](https://32kda.github.io/osm2xp/screenshots/osm2xp_3.png)
 5. Click "Build" on toolbar (hammer icon). Generation process will start
+![step 5](https://32kda.github.io/osm2xp/screenshots/osm2xp_5.png)
 6. After generation finishes, you can go to folder, in which original PBF file was located. You would see generated scenery folder there
 
 ### Some notes on using generated scenery
