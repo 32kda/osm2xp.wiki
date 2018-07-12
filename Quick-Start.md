@@ -17,3 +17,6 @@ Generated scenery should be copied into "Custom Scenery" folder of X-Plane insta
 Of course, generator can't extract and use more data, than OSM map contains, and e.g. choose color of a house.   
 Roads, railways, powerlines, fence are just a lines on a map, and generation can't guarantee that they wouldn't overlap, will contain gates where needed, etc.
 After all - it's generation, please don't expect too much from it.
+
+### Further reading
+[OSM2XP Direcory structure](https://github.com/32kda/osm2xp/wiki/OSM2XP-directory-structure) - take a look if you want to know, where OSM2XP stores default facades, 3D object models, forest definitions etc.
