@@ -4,3 +4,25 @@ Program has built-in facade set editor for editing these sets.
 It can be opened using Tools > Facade set editor from main menu, then, in opened dialog, you should choose facade set folder. This folder could contain facade set descriptor file named _osm2xpFacadeSetDescriptor.xml_, or, if it has been not yet created - default descriptor will be generated.
 
 Editor dialog consist of two areas - facades list to the left and properties/facade details are to the right
+
+![Facade Set Editor 1](https://32kda.github.io/osm2xp/screenshots/facadeset_1.png)
+## Facade set properties
+_Facade set properties_ group contains general facade set information, as well as following actions
+* Add facade, "+" button - allows to add new facade to descriptor by choosing .fac file from current facade set folder only - relative paths or facade copying isn't yet supported
+* Remove facade, "x" button - allows to remove facade from the list, with an option to delete corresponding .fac file if necessary
+* _Adjust facade scale_ - allows to change scale values in choosed .fac file by multiplying them by given factor. Experimental feature, use with care
+* _Generate stubs_ - scans facade set folder and adds .fac files, which aren't present in facade list and creates default properties for them. This feature is smart and e.g. treats double-sided or non-closed facade as fence one automatically
+
+## File properties
+This group contains properties of selected facade. 
+Radio group in the top can be used for setting basic facade type
+* Building - building facade
+* Fence - fence-typed barrier facade
+* Wall - wall-typed barrier facade (e.g. brick or concrete wall)
+* Tank - facade, which could be used for fuel, oil, water storage tanks and gasometers
+* Garage - facades, which could be used for garages
+
+Roof color and Wall color - these props could be used to choose better-suiting facade, if given color is specified in OSM
+
+
+![Facade Set Editor 2](https://32kda.github.io/osm2xp/screenshots/facadeset_2.png)
