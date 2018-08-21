@@ -24,5 +24,8 @@ Radio group in the top can be used for setting basic facade type
 
 Roof color and Wall color - these props could be used to choose better-suiting facade, if given color is specified in OSM
 
+* Industrial - whether this facade could be used for industrial buildings, (power plant, warehouse ...)
+* Commercial - whether this facade could be used for commercial buildings, like mall or office building
+* Residental - whether this facade could be used for residental buildings
 
 ![Facade Set Editor 2](https://32kda.github.io/osm2xp/screenshots/facadeset_2.png)
