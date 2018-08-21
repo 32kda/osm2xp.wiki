@@ -24,8 +24,14 @@ Radio group in the top can be used for setting basic facade type
 
 Roof color and Wall color - these props could be used to choose better-suiting facade, if given color is specified in OSM
 
-* Industrial - whether this facade could be used for industrial buildings, (power plant, warehouse ...)
+Under it there's a group for facade flags:
+* Industrial - whether this facade could be used for industrial buildings like power plant or warehouse 
 * Commercial - whether this facade could be used for commercial buildings, like mall or office building
 * Residental - whether this facade could be used for residental buildings
+* Simple building only - tells whether this facade could be used only for simple-shaped buildings (having 4 sides, usually rectangular)
+* Sloped roof - should sloped roof be used for this facade
 
+Following numeric properties are in the bottom of facade props section:
+* Min and max vector length - this properties aren't supported in current (3.3.x) release, maybe support will be added in future
+* Min 
 ![Facade Set Editor 2](https://32kda.github.io/osm2xp/screenshots/facadeset_2.png)
