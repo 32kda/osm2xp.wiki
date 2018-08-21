@@ -44,6 +44,9 @@ Tab shown below can be used to preview facade and it's markup (segments division
 
 ## Read more
 [Facade creation](https://developer.x-plane.com/article/facade-creation/)
+
 [Standalone Java tools for facade preview and marking](https://github.com/32kda/com.onpositive.facadetools)
+
 [Facade .fac file format specification](https://developer.x-plane.com/?article=x-plane-10-facade-fac-file-format-specification)
+
 [Facade tuning and tips](https://developer.x-plane.com/2010/07/facade-tuning-and-tips/)
