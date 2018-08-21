@@ -38,11 +38,11 @@ Following numeric properties are in the bottom of facade props section:
 
 Latest two properties are good to use to e.g. separate facade suitable for small private houses or 1-2 level townhouses and facade which could be used for 10-20 level appartment blocks.
 
-##Preview
+## Preview
 Tab shown below can be used to preview facade and it's markup (segments divisions by width and height, denoted by red lines)
 ![Facade Set Editor 2](https://32kda.github.io/osm2xp/screenshots/facadeset_2.png)
 
-##Read more
+## Read more
 [Facade creation](https://developer.x-plane.com/article/facade-creation/)
 [Standalone Java tools for facade preview and marking](https://github.com/32kda/com.onpositive.facadetools)
 [Facade .fac file format specification](https://developer.x-plane.com/?article=x-plane-10-facade-fac-file-format-specification)
