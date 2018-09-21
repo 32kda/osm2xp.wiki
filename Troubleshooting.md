@@ -9,7 +9,8 @@ For other options and additional info, please read:
 
 **A:** This is a known issue, which is unfortunately not yet resolved - it's caused by PBF parser creating too much objects and keeping them even when it's not necessary. For now an only way to avoid this is using smaller PBF files. As one of the other options, you can change file _osm2xp.ini_ in program root folder to look like following:
 
-`-startup
+`
+-startup
 plugins/org.eclipse.equinox.launcher_1.4.0.v20161219-1356.jar
 --launcher.library
 plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.1.551.v20171108-1834
@@ -21,5 +22,6 @@ plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.1.551.v20171108-1834
 -Xmx8192m
 -XX:+UseParallelGC
 -XX:PermSize=256M
--XX:MaxPermSize=512M`
+-XX:MaxPermSize=512M
+`
 (Please don't change _--startup_ and _launcher.library_ entries, add only arguments below them.)
