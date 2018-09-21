@@ -7,21 +7,6 @@ For other options and additional info, please read:
 
 **Q:** I'm generating map based on large file (300-500mb and more), and encountered a memory problem like "GC overhead limit exceeded" or "Java Heap Space"
 
-**A:** This is a known issue, which is unfortunately not yet resolved - it's caused by PBF parser creating too much objects and keeping them even when it's not necessary. For now an only way to avoid this is using smaller PBF files. As one of the other options, you can change file _osm2xp.ini_ in program root folder to look like following:
-
-`
--startup
-plugins/org.eclipse.equinox.launcher_1.4.0.v20161219-1356.jar
---launcher.library
-plugins/org.eclipse.equinox.launcher.win32.win32.x86_64_1.1.551.v20171108-1834
---launcher.XXMaxPermSize
-256m
--vmargs
--Dosgi.requiredJavaVersion=1.8
--Xms512m
--Xmx8192m
--XX:+UseParallelGC
--XX:PermSize=256M
--XX:MaxPermSize=512M
-`
-(Please don't change _--startup_ and _launcher.library_ entries, add only arguments below them.)
+**A:** This issue is caused by inefficient node and way information storage in versions prior to 3.4.0. Since 3.4.0 storage was improved and now generation of scenery based on 500mb PBF file requires ~4Gb of RAM. If you need to generate smth larger, you can modify (or add, if it's absent) -Xmx param after -vmargs in file _osm2xp.ini_ in program root folder to allow e.g. 8Gb:
+`-Xmx8192m`
+But for now program wouldn't be able to generate very large scenarios, like whole Western Europe.
