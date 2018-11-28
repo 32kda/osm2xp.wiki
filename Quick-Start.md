@@ -23,3 +23,5 @@ After all - it's generation, please don't expect too much from it.
 [OSM2XP Direcory structure](https://github.com/32kda/osm2xp/wiki/OSM2XP-directory-structure) - take a look if you want to know, where OSM2XP stores default facades, 3D object models, forest definitions etc.
 
 [Using Facade Set Editor](https://github.com/32kda/osm2xp/wiki/Facade-Set-editor)
+
+[Generating airfields](https://github.com/32kda/osm2xp/wiki/Airfield-Generation)
