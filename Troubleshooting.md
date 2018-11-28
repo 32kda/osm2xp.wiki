@@ -17,7 +17,7 @@ _Error: Could not create the Java Virtual Machine._
 
 _Error: A fatal exception has occurred/ Program will exit_
 
-**A:**: Try installing latest JVM or JDK. With java versions prior to 8 OSM2XP wouldn't work at all.
+**A:** Try installing latest JVM or JDK. With java versions prior to 8 OSM2XP wouldn't work at all.
 
 **Q:**: I've closed/moved necessary view, necessary tab, goofed up window layout in another way
 
