@@ -10,3 +10,15 @@ For other options and additional info, please read:
 **A:** This issue is caused by inefficient node and way information storage in versions prior to 3.4.0. Since 3.4.0 storage was improved and now generation of scenery based on 500mb PBF file requires ~4Gb of RAM. If you need to generate smth larger, you can modify (or add, if it's absent) -Xmx param after -vmargs in file _osm2xp.ini_ in program root folder to allow e.g. 8Gb:
 `-Xmx8192m`
 But for now program wouldn't be able to generate very large scenarios, like whole Western Europe.
+
+**Q:** While trying to start OSM2XP, I get error like folowing:
+
+_Error: Could not create the Java Virtual Machine._
+
+_Error: A fatal exception has occurred/ Program will exit_
+
+**A:**: Try installing latest JVM or JDK. With java versions prior to 8 OSM2XP wouldn't work at all.
+
+**Q:**: I've closed/moved necessary view, necessary tab, goofed up window layout in another way
+
+**A:**: Since 3.5.0, you can choose "Reset Window Layout" action under "tools" menu item (gear icon) in main toolbar.
