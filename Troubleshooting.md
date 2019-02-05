@@ -23,7 +23,7 @@ _Error: A fatal exception has occurred/ Program will exit_
 
 **A:** Add `--add-modules=ALL-SYSTEM` to osm2xp.ini file. Please read more here:
 * https://www.eclipse.org/forums/index.php/t/1089060/
-*https://wiki.eclipse.org/Configure_Eclipse_for_Java_9#Configure_Eclipse_for_Java_9_modules
+* https://wiki.eclipse.org/Configure_Eclipse_for_Java_9#Configure_Eclipse_for_Java_9_modules
 
 **Q:** I've closed/moved necessary view, necessary tab, goofed up window layout in another way
 
