@@ -1,3 +1,5 @@
+Before all - if you encounter problems when launching the app and don't even see it's main window - ensure you have at least Java 8 installed and JAVA_HOME enviroment variable set.
+
 **Q:**  When I start the .exe I get an error message: _The osm2xp executable launcher was unable to locate its companion shared library_
 
 **A:** Some unzipping tools are truncating file paths, which are too long, program can't find necessary jar library because of that. To avoid this, use for example [7zip](https://sourceforge.net/projects/sevenzip/files/latest/download), a free unzipping tool which doesn't have such a problem. Besides that, try to use short path for installed program (like _D:\osm2xp_). Also, it's usually better to use paths without spaces.
@@ -24,6 +26,19 @@ _Error: A fatal exception has occurred/ Program will exit_
 **A:** Add `--add-modules=ALL-SYSTEM` to osm2xp.ini file. Please read more here:
 * https://www.eclipse.org/forums/index.php/t/1089060/
 * https://wiki.eclipse.org/Configure_Eclipse_for_Java_9#Configure_Eclipse_for_Java_9_modules
+
+**Q:** When starting program, I see "Java was started but returned exit code 1" 
+
+**A:** Add the following to `osm2xp.ini` in app folder:
+```
+-XX:-UseCompressedOops
+-vm
+C:\Program Files\Java\jdk1.7.0_21\jre\bin\server\jvm.dll
+```
+
+Add this **before** `--vmargs` line
+
+Read more here: https://troubleshooter.xyz/wiki/fix-java-was-started-but-returned-exit-code-1/
 
 **Q:** I've closed/moved necessary view, necessary tab, goofed up window layout in another way
 
