@@ -6,6 +6,8 @@ _{osm2xp_directory}\osm2xp.exe_ - main program executable on Windows, use it to 
 
 _{osm2xp_directory}\osm2xp_ - main program executable on Linux
 
+_{osm2xpc_directory}\osm2xpc.jar_ - main program JAR for OSMXP console version. Use command `java -jar osm2xpc.jar [parameters]` to launch console version
+
 _{osm2xp_directory}\xplane_ - root folder for X-Plane - related xml config files and different resource folders 
 
 _{osm2xp_directory}\xplane\facades_ - contains default facade set with descriptor file _osm2xpFacadeSetDescriptor.xml_ inside it. If you don't have prepared facade set and just want to configure one facade set for your work - you can add your facades to this folder and modify _osm2xpFacadeSetDescriptor.xml_ to register them. 
