@@ -16,7 +16,7 @@ _{osm2xp_directory}\xplane\forests_ - contains forest definitions used by genera
 
 _{osm2xp_directory}\xplane\objects_ - contains 3D objects used by generator. All custom objects you want to use (object-based buildings, containers, towers etc.) should be placed into this folder and then registered in OSM2XP UI
 
-_{osm2xp_directory}\xplane\specobjects_ - contains objects, for which special generation is used. For now it's only chimney models with names in format _chimney-nnn.obj_, where _nnn_ means height in meters and will be used by OSM2XP to select model closest to chimney height specified in OSM. If you want to add/customize chimney models, just place them here and name in same manner. No need to register them.
+_{osm2xp_directory}\xplane\specobjects_ - contains objects, for which special generation is used. For now these are chimney and cooling tower models with names in format _chimney-nnn.obj_, where _nnn_ means height in meters and will be used by OSM2XP to select model closest to chimney height specified in OSM. If you want to add/customize chimney models, just place them here and name in same manner. No need to register them.
 
 _{osm2xp_directory}\xplane\specfacades_ - contains special facades, which will be used for generating "special" stuff like fence, walls, garages or tanks/gasometers. Tese facades will be used only if current facade set contains no facades for this special structure types specified.
 
@@ -37,7 +37,7 @@ _{osm2xp_directory}\workspace\resources\forests_ - contains forest definitions u
 
 _{osm2xp_directory}\workspace\resources\objects_ - contains 3D objects used by generator. All custom objects you want to use (object-based buildings, containers, towers etc.) should be placed into this folder and then registered in OSM2XP UI
 
-_{osm2xp_directory}\workspace\resources\specobjects_ - contains objects, for which special generation is used. For now it's only chimney models with names in format _chimney-nnn.obj_, where _nnn_ means height in meters and will be used by OSM2XP to select model closest to chimney height specified in OSM. If you want to add/customize chimney models, just place them here and name in same manner. No need to register them.
+_{osm2xp_directory}\workspace\resources\specobjects_ - contains objects, for which special generation is used. For now these are chimney and cooling tower models with names in format _chimney-nnn.obj_, where _nnn_ means height in meters and will be used by OSM2XP to select model closest to chimney height specified in OSM. If you want to add/customize chimney models, just place them here and name in same manner. No need to register them.
 
 _{osm2xp_directory}\workspace\resources\specfacades_ - contains special facades, which will be used for generating "special" stuff like fence, walls, garages or tanks/gasometers. Tese facades will be used only if current facade set contains no facades for this special structure types specified.
 
