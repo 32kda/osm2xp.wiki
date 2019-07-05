@@ -22,6 +22,8 @@ Besides `house`, following types (and corresponding folder names) can be used:
 Models placed in given folders, should have `_NxM` part in file name specifyng model length and width. Example: `house_10x12.obj`. Of course, size on the map would almost never be so exact. Default tolerance for model by size selection is 10%, but you can change it on _3D Objects_ tab, under _Object by polygon selection options_
 Second option there is a max perimeter, which would always be simplified to rectangular shape when selectiong model - since model can be selected by size only for rectangular polygon, and user most likely wouldn't care too much about small houses exact shapes.
 
+Big thanks to user **Lenya69** from forum avsim.su for creating several houses models. Other houses model was taken from WorldModels library.
+
 ## Objects choosed by rules (since 2.x)
 
 Rules configuration page looks like following:
