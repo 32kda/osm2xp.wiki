@@ -19,7 +19,7 @@ Launch OSM2XP, switch to newly introduced "Airfields" tab and enable airfield ge
 
 ## How generation happens
 
-Generated airfields wouldn't be autoinstalled together with generated scenery (besides the case when you have only one airfield covered in given PBF and corresponding checkbox to use it as "main" airfield is checked). In other cases - there would be a folder {Generated scenario folder}/airports , which would contain all generated scenarios preffixed with 'osm2xp_', like
+Generated airfields wouldn't be autoinstalled together with generated scenery (besides the case when you have only one airfield covered in given PBF and corresponding checkbox to use it as "main" airfield is checked). If input file have more than one airfield, sceneries for them will be place in same folder with input file and generated scenery (starting from 4.3.0) or inside a folder {Generated scenary folder}/airports (4.2.1 and lower). Airport scenery folders will have preffix 'osm2xp_', like
 `osm2xp_UNBG
 osm2xp_UNBI
 osm2xp_UNBO`
