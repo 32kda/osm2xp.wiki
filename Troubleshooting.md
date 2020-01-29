@@ -33,8 +33,9 @@ _Error: A fatal exception has occurred/ Program will exit_
 ```
 -XX:-UseCompressedOops
 -vm
-C:\Program Files\Java\jdk1.7.0_21\jre\bin\server\jvm.dll
+{Java Install Path}\jre\bin\server\jvm.dll
 ```
+Here {Java Install Path} is usually smth like `C:\Program Files\Java\jdk1.8.0_101`
 
 Add this **before** `--vmargs` line
 
