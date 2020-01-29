@@ -57,7 +57,7 @@ Flattening will work only if correct airfield elevation in meters above Mean Sea
 
 ### Unnamed airfields
 
-If no name is specified for airfield/orphan runway - OSM2XP will try to get the nearest geoname online, using REST call to  http://api.geonames.org , if the network is available and you've not switched this off in settings. If you want to get the nearest geoname offline - you can download `geo.zip` file from [here](https://sourceforge.net/projects/osm2xp/files/) and unpack its context into the OSM2XP folder.
+If no name is specified for airfield/orphan runway - OSM2XP will try to get the nearest geoname online, using REST call to  http://api.geonames.org , if the network is available and you've not switched this off in settings. If you want to get the nearest geoname offline - you can download offline geoindex file `geo.zip` from [here](https://sourceforge.net/projects/osm2xp/files/) and unpack its context into the OSM2XP folder.
 
 ### Read more
 
