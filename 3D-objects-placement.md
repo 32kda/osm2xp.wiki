@@ -17,6 +17,8 @@ Besides `house`, following types (and corresponding folder names) can be used:
 
 `xplane/objects/office` - office buildings
 
+`xplane/objects/house` - houses, detached homes
+
 `xplane/objects/garage` - garages
 
 Models placed in given folders should have `_NxM` part in file name specifying model length and width. Example: `house_10x12.obj`. Of course, size on the map would almost never be so exact. Default tolerance for model by size selection is 10%, but you can change it on _3D Objects_ tab, under _Object by polygon selection options_
