@@ -10,7 +10,7 @@ On the same page, you can set type constants used for railway and power lines.
 
 ## Street lights using Object Strings (from 4.6.0)
 
-4.6.0 has Street Lights generation support, but not in the way it was planned to be in the old OSM2XP 2 or how it's done in World2XPlane. Currently, OSM2XP uses X-Plane _Object Strings_ feature to generate street lights. The program defines, whether a given road needs to have lights near it (road needs to be a highway - if corresponding flag is selected or have a `lit` tag - except `no` value of course,  or have 3 lanes and more). After that OSM2XP generates one or two Object strings with lights in parallel with the road.
+4.6.0 has Street Lights generation support, but not in the way it was planned to be in the old OSM2XP 2 or how it's done in World2XPlane. Currently, OSM2XP uses X-Plane _Object Strings_ feature to generate street lights. The program defines, whether a given road needs to have lights near it (road needs to be a highway - if the corresponding flag is selected or have a `lit` tag - except `no` value of course,  or have 3 lanes and more). After that OSM2XP generates one or two Object strings with lights in parallel with the road.
 
  Street Lights tab is brought back and now it's pretty simple. It contains a field for the light object string path, a flag whether to generate lights for highway roads or not, street lights interval (50m by default) and default lane width 
 to calculate lights offset from the road centerline.
