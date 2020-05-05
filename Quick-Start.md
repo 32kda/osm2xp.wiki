@@ -17,7 +17,7 @@ If your input name is e.g. `my_city.pbf`, you'll get a folder named `my_city` co
 
 #### Airfields installation
 
-If you've chosen to generate Airfields:
+If you've chosen to generate Airfields (read more [here](https://github.com/32kda/osm2xp/wiki/Airfield-Generation)):
 
 * If input PBF contains only one airfield, nothing more needs to be done - `apt.dat` for this airfield will be placed inside `my_city` scenery folder
 * If input PBF contains two or more airfields - a folder named `my_city_airfields` will be created near your input `my_city.pbf`, containing several subfolders named like `osm2xp_[Airfield_ICAO]` or `osm2xp_[Airfield_name]`. You'll need to select folders for the airfields you want to install and copy them under the `Custom Scenery` subfolder of your X-Plane installation folder.
