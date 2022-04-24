@@ -33,6 +33,6 @@ OSM2XP 5 has a new ability - specifying a ruleset on JavaScript-based language t
 This code is placed into the file called like `roads_city_eu.csv`, where `roads`/`railways` is the path type, `city/country` means area type (refer other tutorials on how this is determined) and if suffix `_eu` is added - the this network is designed for EU area. If no `_eu` is present, this would be used for all other countries.
 There are 3 columns - rule name, rule JavaScript, code and resulting path code (integer number). Rules are matched from top to bottom, so if rules on lines 3,4 and 5 matches some way - path type from rule 3 would be used.
 
-In the rule itself, `item.` is the current object name. This object has all of current way/relation properties as fields. For example, condition `item.highway == 'primary'` will be `true` (will matc) the way having `highway=primary` tag on OSM.
+In the rule itself, `item.` is the special, "current" object name. This object has all of current way/relation properties as fields. For example, condition `item.highway == 'primary'` will be `true` (will matc) the way having `highway=primary` tag on OSM.
 
 All rule `csv` files could be found under `{osm2xp}/xplane ` folder, thanks Oliver (DerRoteBaron) for describing these rules and corresponding path types.
