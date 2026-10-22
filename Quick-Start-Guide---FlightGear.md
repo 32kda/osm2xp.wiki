@@ -3,7 +3,7 @@ This guide walks through generating scenery for [FlightGear](https://www.flightg
 ## Before you start
 
 * Install Java 11 or newer - OSM2XP 4.7+ requires Java 11.
-* Have FlightGear installed with terrain for your area available (TerraSync or a local scenery folder). OSM2XP does **not** generate terrain; it adds buildings, objects, roads/railways and airfields on top of existing terrain.
+* OSM2XP builds on top of FlightGear terrain but does not create it. When terrain is needed (building elevation probing, airfield BTG patching or forests) it automatically downloads the BTG tiles for the input area from the FlightGear TerraSync mirrors. If **FlightGear scenery path** points at a scenery root that already contains those tiles, they are copied from there instead of being downloaded, which saves bandwidth and generation time.
 * Get an OSM extract for the area of interest, e.g. from [bbbike.org](https://extract.bbbike.org/).
 * Optionally, have an existing FlightGear scenery folder and the `fgelev` utility ready. `fgelev` is only needed for terrain formats that cannot be read in-process; the default BTG terrain is read by OSM2XP itself.
 
@@ -12,7 +12,7 @@ This guide walks through generating scenery for [FlightGear](https://www.flightg
 0. Edit/elaborate the area of interest on the OSM site first if needed.
 1. Launch OSM2XP and choose **FlightGear Mode** from the toolbar **Modes** menu.
 2. On the **Scenery** tab, set **Scene file** to your OSM `.pbf` (use **Browse** or paste the path) and adjust **Scene name** - the generated folder will use this name.
-3. Go to the **FlightGear Sim** tab and set **FlightGear scenery path** to the root of an existing FlightGear scenery installation (the folder containing `Terrain/`, `Objects/`, ...). Terrain tiles are taken from there when present, otherwise downloaded from the configured TerraSync mirrors, and are cached in the `source_tiles` folder in the working directory. The **fgelev executable** field is optional and only used for terrain that cannot be read in-process.
+3. Go to the **FlightGear Sim** tab and set **FlightGear scenery path** to the root of an existing FlightGear scenery installation (the folder containing `Terrain/`, `Objects/`, ...). The terrain tiles needed for the run are taken from there when present, otherwise downloaded from the configured TerraSync mirrors. Original tiles are cached in `source_tiles` in the working folder (falling back to the input folder, then the OS temp folder) and reused on later runs. The **fgelev executable** field is optional and only used for terrain that cannot be read in-process.
 4. On the **FlightGear Buildings** tab:
    * **Generate buildings (OSMBuildings shader)** writes buildings as a `BUILDING_LIST` rendered by FlightGear's OSMBuildings shader. Rectangular and near-rectangular footprints are supported directly; complex shapes fall back to 3D objects or are skipped.
    * **Place buildings at terrain elevation** probes the terrain so building bases follow the ground.
@@ -38,8 +38,9 @@ The output folder contains, among other things:
 * `Objects/<band>/<bucket>/` - `.stg` scenery scripts with `BUILDING_LIST`, `OBJECT_SHARED_AGL` and `LINE_FEATURE_LIST` entries.
 * `Models/` - the bundled 3D models (`.ac`) and their textures referenced by the `.stg` files.
 * `NavData/apt/<ICAO>/apt.dat` - the generated airports.
+* `Terrain/` - the terrain tiles for the generated area (present when terrain preparation ran, which is the default).
 
-Copy `Objects/`, `Models/` and `NavData/` into a FlightGear scenery root, or use the generated folder itself as a scenery root. Keep a terrain source (TerraSync or `$FG_ROOT/Scenery`) **after** this root in the search order, because the OSM2XP scenery contains no terrain. Then add the root via `--fg-scenery`, the `FG_SCENERY` environment variable or the FlightGear Launcher, and let the navigation cache rebuild.
+Copy `Objects/`, `Models/`, `NavData/` and `Terrain/` into a FlightGear scenery root, or use the generated folder itself as a scenery root. The `Terrain/` folder contains the tiles for the generated area - downloaded or copied from your scenery path, and patched when airfield patching was enabled - so terrain is not missing inside that area. Buckets outside it still come from another terrain source, so keep TerraSync or `$FG_ROOT/Scenery` **after** this root in the search order. Then add the root via `--fg-scenery`, the `FG_SCENERY` environment variable or the FlightGear Launcher, and let the navigation cache rebuild.
 
 See the full [FlightGear scenery installation guide](https://github.com/32kda/osm2xp/blob/master/docs/flightgear-scenery-installation.md) for details, including `apt.dat` handling, `fgelev` and troubleshooting.
 
